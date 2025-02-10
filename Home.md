@@ -1,3 +1,3 @@
 Welcome to the apiTest wiki!
 
-![GitOps_large_font drawio 300](https://github.com/user-attachments/assets/e7acf551-cc67-4ba2-961e-c57875b85f37)
+![GitOps_large_font drawio (2)](https://github.com/user-attachments/assets/4d89f4cb-8919-4f64-9c81-8b3a18fc57c2)
