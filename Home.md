@@ -1,4 +1,3 @@
 Welcome to the apiTest wiki!
 
-
-![GitOps_large_font drawio (5)](https://github.com/user-attachments/assets/ac11e634-037c-4558-b40f-1c66c44f76e7)
+![GitOps_large_font drawio (6)](https://github.com/user-attachments/assets/be564f3f-49f4-4318-9f42-63abdeed7e16)
